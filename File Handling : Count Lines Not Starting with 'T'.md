@@ -28,9 +28,13 @@ print("Number of lines not starting with T:", count)
 input:
 
 The sun is shining.
+
 Today is Monday.
+
 Python is easy.
+
 This is a story.
+
 Welcome to Python.
 
 output:
